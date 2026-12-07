@@ -28,6 +28,9 @@ My reviewer confirmed that the new resume link works and is easy to find.
 - LinkedIn and GitHub links work.
 - Technical projects are accessible.
 - Updated resume navigation was reviewed successfully.
+- Keyboard navigation using Tab and Enter passed.
+- Phone-sized browser layout passed.
+- Resume download was verified again.
 
 ### AI Assistance
 
@@ -35,7 +38,6 @@ I used ChatGPT to assist with HTML, CSS, documentation, and troubleshooting. I m
 
 ### Remaining Work
 
-- Complete mobile and keyboard accessibility checks.
 - Update my individual contribution to Bench & Bolt when the group project is finalized.
 - Continue improving my portfolio as I complete new projects.
 
