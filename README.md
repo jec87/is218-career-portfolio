@@ -58,3 +58,33 @@ Initial implementation commit: 990a48a
 
 Repository: https://github.com/jec87/is218-bench-and-bolt
 
+
+## Integrated Build
+
+### Project Links
+
+- Published portfolio: https://jec87.github.io/is218-career-portfolio/
+- Repository: https://github.com/jec87/is218-career-portfolio
+- Peer feedback: https://github.com/jec87/is218-career-portfolio/issues/2
+
+### What Changed
+
+I integrated my Digital Closet and Bench & Bolt case studies, individual contributions, resume, GitHub profile, LinkedIn profile, and project repository links into one portfolio.
+
+### Design Decision
+
+I chose a simple and clean layout to help recruiters and hiring managers quickly find my projects, technical skills, and professional experience.
+
+### What I Checked
+
+- Keyboard navigation using Tab and Enter.
+- Phone-sized browser layout.
+- Resume download.
+- Professional profile and project links.
+- Classmate feedback and navigation retesting.
+- Successful GitHub Pages deployment.
+
+### What's Next
+
+Update the Bench & Bolt case study as the team completes the final group project and continue improving the portfolio.
+
