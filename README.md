@@ -45,3 +45,16 @@ I used ChatGPT to assist with HTML, CSS, documentation, and troubleshooting. I m
 
 The website files are located in the docs folder. Updates pushed to the main branch are published through GitHub Pages.
 
+
+### My Individual Contribution to Bench & Bolt
+
+I was responsible for the initial project setup, customer research, intake form development, and input validation.
+
+I implemented the Flask application, SQLite database, HTML templates, request tracking, and status transitions.
+
+I also created automated tests. All eight initial pytest tests passed, and I manually verified that saved requests remained available after restarting the application.
+
+Initial implementation commit: 990a48a
+
+Repository: https://github.com/jec87/is218-bench-and-bolt
+
