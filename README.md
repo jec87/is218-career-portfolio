@@ -96,3 +96,14 @@ browser-demo, code, test, and plan links, and a cream/forest/sage visual update.
 The existing resume, research, project contributions, and professional links
 are retained. The Bench & Bolt demo link requires that repository's `docs/`
 directory to be published with GitHub Pages. This update used AI assistance.
+
+
+## Portfolio visual refresh and full app demo
+
+Cream canvas, bold headings, pastel project cards, and original project
+screenshots support the refreshed IS218 portfolio. The Digital Closet action
+now targets the actual Flask app at https://jiyeonchoi.xyz/digital-closet/.
+This requires the separate Digital Closet deployment workflow to succeed.
+The full app includes registration, login, uploads, Discover, saved outfits,
+and account management. Local desktop accounts remain in their local database.
+This update used AI assistance.

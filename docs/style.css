@@ -402,3 +402,251 @@ body {
     scroll-behavior: auto;
   }
 }
+
+/* Jiyeon's illustrated project presentation */
+:root {
+  --background: #fffaf1;
+  --text: #242322;
+  --muted: #55504b;
+  --accent: #3b3834;
+  --border: #bdb4aa;
+  --white: #fffdf7;
+}
+header {
+  max-width: 1440px;
+  margin: auto;
+  padding: 28px 4%;
+}
+.logo {
+  letter-spacing: -1px;
+  font-size: 28px;
+}
+nav a {
+  font-weight: 700;
+}
+main {
+  max-width: 1440px;
+  padding: 0 4%;
+}
+h1,
+h2,
+h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 60px;
+  align-items: center;
+  padding: 90px 0;
+}
+.hero h1 {
+  font-size: clamp(48px, 6.3vw, 88px);
+  line-height: 1;
+  letter-spacing: -4px;
+}
+.hero h1 em {
+  color: #8d4764;
+  font-style: normal;
+}
+.hero p {
+  font-size: 19px;
+  max-width: 440px;
+}
+.eyebrow,
+.window-bar {
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.button,
+.links a {
+  border: 1.5px solid var(--text);
+  background: transparent;
+  color: var(--text);
+  padding: 12px 22px;
+  font-weight: 700;
+  border-radius: 30px;
+}
+.button:hover,
+.links a:hover {
+  background: #d6c9ed;
+  color: #242322;
+}
+.hero-feature {
+  background: #dce6ce;
+  padding: 30px;
+  border: 1.5px solid #242322;
+  border-radius: 32px 32px 8px 32px;
+}
+.preview-window {
+  display: block;
+  background: #fffaf1;
+  border: 1.5px solid #242322;
+  border-radius: 12px;
+  box-shadow: 8px 8px 0 #24232218;
+  overflow: hidden;
+  text-decoration: none;
+}
+.window-bar {
+  display: block;
+  background: #efd38f;
+  padding: 10px 16px;
+  border-bottom: 1px solid #242322;
+  color: #242322;
+}
+.preview-window img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+.feature-caption {
+  margin-top: 26px;
+}
+.feature-caption > span {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.feature-caption h2 {
+  font-size: 30px;
+  margin: 10px 0 20px;
+  line-height: 1.1;
+}
+.feature-caption .button {
+  background: #d6c9ed;
+}
+#projects > h2 {
+  font-size: clamp(46px, 7vw, 82px);
+  max-width: 800px;
+}
+.project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+.project {
+  display: block;
+  border: 1.5px solid #242322;
+  border-radius: 26px;
+  background: #f2d6df;
+}
+.project:nth-child(2) {
+  background: #cce3ed;
+}
+.project-image {
+  min-height: 0;
+  padding: 30px 30px 10px;
+  background: transparent;
+}
+.project-image img {
+  width: 100%;
+  height: 275px;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid #242322;
+  border-radius: 12px;
+  box-shadow: 7px 7px 0 #24232213;
+}
+.project-image h3,
+.project-image p {
+  display: none;
+}
+.project-content {
+  padding: 25px 30px 35px;
+}
+.project-content h3 {
+  font-size: 40px;
+  margin-top: 14px;
+}
+.project-content h4 {
+  font-size: 16px;
+}
+.project-content p {
+  color: #3f3b38;
+}
+.project-content .links a:first-child {
+  background: #fffaf1;
+  color: #242322;
+}
+#about {
+  background: #e3ecd9;
+  border-radius: 24px;
+  padding: 40px;
+  margin: 25px 0;
+}
+#about h2 {
+  font-size: clamp(34px, 4vw, 52px);
+}
+.skills span {
+  background: #fffaf1;
+  border-color: #242322;
+}
+.research-card {
+  border: 1px solid #bdb4aa;
+  box-shadow: none;
+}
+.research-card h3 {
+  letter-spacing: -0.5px;
+}
+#contact {
+  padding: 50px;
+  background: #e6dcef;
+  border-radius: 24px;
+  margin: 50px 0;
+}
+#contact h2 {
+  font-size: clamp(44px, 6vw, 72px);
+}
+.case-hero h1 {
+  font-size: clamp(46px, 6vw, 78px);
+}
+@media (max-width: 900px) {
+  .hero {
+    gap: 30px;
+  }
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+  .hero-feature {
+    padding: 20px;
+  }
+  .project-content {
+    padding: 24px;
+  }
+  .project-image {
+    padding: 20px 20px 0;
+  }
+  .project-image img {
+    height: 220px;
+  }
+}
+@media (max-width: 700px) {
+  .hero,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 45px 0;
+    gap: 35px;
+  }
+  .hero h1 {
+    font-size: 56px;
+  }
+  .preview-window img {
+    height: 260px;
+  }
+  #about,
+  #contact {
+    padding: 26px;
+  }
+  header {
+    align-items: center;
+  }
+  .project-image img {
+    height: 240px;
+  }
+}
