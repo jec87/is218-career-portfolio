@@ -650,3 +650,30 @@ h3 {
     height: 240px;
   }
 }
+
+/* Focused work, about, and contact presentation. */
+.project-content {
+  padding-bottom: 32px;
+}
+.project-content h3 {
+  font-size: clamp(32px, 4vw, 48px);
+}
+.calculator-project {
+  grid-column: 1 / -1;
+  background: #f2df9d;
+}
+.calculator-project .project-content {
+  padding: 40px;
+  max-width: 780px;
+}
+#projects {
+  padding-bottom: 70px;
+}
+#about {
+  margin-top: 60px;
+}
+@media (max-width: 700px) {
+  .calculator-project .project-content {
+    padding: 26px;
+  }
+}

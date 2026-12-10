@@ -107,3 +107,11 @@ This requires the separate Digital Closet deployment workflow to succeed.
 The full app includes registration, login, uploads, Discover, saved outfits,
 and account management. Local desktop accounts remain in their local database.
 This update used AI assistance.
+
+
+## Focused homepage
+
+The homepage now contains Work, About, and Contact. Selected projects cover
+Digital Closet, Bench & Bolt, and the CLI Calculator. Detailed case-study and
+source links remain on the cards. Career research and the extended technical
+coursework grid were removed from the homepage at the owner's request.
