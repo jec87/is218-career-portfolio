@@ -1,425 +1,487 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jiyeon Choi | UX/UI Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header>
-    <a class="logo" href="#home">JC.</a>
-    <nav aria-label="Main navigation">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#home">JC.</a>
+      <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
         <a href="#technical-projects">Technical Work</a>
-<a href="#research">Research</a>
+        <a href="#research">Research</a>
         <a href="resume.docx">Résumé</a>
-<a href="#contact">Contact</a>
-    </nav>
-</header>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-<main>
+    <a class="skip" href="#home">Skip to content</a>
+    <main>
+      <section class="hero" id="home">
+        <span class="eyebrow">NJIT · UX/UI DESIGN</span>
+        <h1>
+          Jiyeon Choi.<br /><em>Thoughtful design.</em><br />Everyday impact.
+        </h1>
+        <p>
+          I'm an NJIT student interested in UX/UI design, human-computer
+          interaction, and creating meaningful digital experiences.
+        </p>
+        <a class="button" href="#projects">Explore my work</a>
+      </section>
 
-<section class="hero" id="home">
-    <span class="eyebrow">DESIGN • TECHNOLOGY • HUMAN EXPERIENCE</span>
-    <h1>Hi, I'm Jiyeon.<br> I design with people in mind.</h1>
-    <p>
-        I'm an NJIT student interested in UX/UI design,
-        human-computer interaction, and creating meaningful
-        digital experiences.
-    </p>
-    <a class="button" href="#projects">Explore my work</a>
-</section>
+      <section id="about">
+        <span class="eyebrow">ABOUT ME</span>
+        <h2>Design with purpose.</h2>
+        <p>
+          My interests combine creativity, technology, and understanding how
+          people interact with digital products. I enjoy developing interfaces
+          that are simple, accessible, and useful.
+        </p>
 
-<section id="about">
-    <span class="eyebrow">01 / ABOUT ME</span>
-    <h2>Design with purpose.</h2>
-    <p>
-        My interests combine creativity, technology, and understanding
-        how people interact with digital products. I enjoy developing
-        interfaces that are simple, accessible, and useful.
-    </p>
+        <div class="skills">
+          <span>UX/UI Design</span>
+          <span>User Research</span>
+          <span>Prototyping</span>
+          <span>HTML & CSS</span>
+          <span>Python</span>
+          <span>GitHub</span>
+          <span>Usability Testing</span>
+        </div>
+      </section>
 
-    <div class="skills">
-        <span>UX/UI Design</span>
-        <span>User Research</span>
-        <span>Prototyping</span>
-        <span>HTML & CSS</span>
-        <span>Python</span>
-        <span>GitHub</span>
-        <span>Usability Testing</span>
-    </div>
-</section>
+      <section id="projects">
+        <span class="eyebrow">SELECTED WORK</span>
+        <h2>My projects.</h2>
 
-<section id="projects">
-    <span class="eyebrow">02 / SELECTED WORK</span>
-    <h2>My projects.</h2>
-
-    <div class="project-grid">
-
-        <article class="project">
+        <div class="project-grid">
+          <article class="project">
             <div class="project-image closet">
-                <span>01</span>
-                <h3>My Digital Closet</h3>
-                <p>Personal style, simplified.</p>
+              <h3>My Digital Closet</h3>
+              <p>Personal style, simplified.</p>
             </div>
 
             <div class="project-content">
-                <span class="eyebrow">INDIVIDUAL PROJECT</span>
-                <h3>Digital Closet</h3>
-                <p>
-                    A personal wardrobe application that helps users
-                    organize clothing, plan outfits, and discover inspiration.
-                </p>
+              <span class="eyebrow">INDIVIDUAL PROJECT</span>
+              <h3>Digital Closet</h3>
+              <p>
+                A personal wardrobe application that helps users organize
+                clothing, plan outfits, and discover inspiration.
+              </p>
 
-                <h4>The problem</h4>
-                <p>
-                    Organizing clothing and deciding what to wear
-                    can become overwhelming.
-                </p>
+              <h4>The problem</h4>
+              <p>
+                Organizing clothing and deciding what to wear can become
+                overwhelming.
+              </p>
 
-                <h4>My contribution</h4>
-                <p>
-                    I developed the interface, authentication,
-                    clothing uploads, wardrobe categories,
-                    private outfit history, and Discover page.
-                </p>
+              <h4>My contribution</h4>
+              <p>
+                I developed the interface, authentication, clothing uploads,
+                wardrobe categories, private outfit history, and Discover page.
+              </p>
 
-                <h4>Feedback and improvements</h4>
-                <p>
-                    Peer feedback encouraged me to add personal
-                    clothing photos, category folders, deletion,
-                    and outfit inspiration.
-                </p>
+              <h4>Feedback and improvements</h4>
+              <p>
+                Peer feedback encouraged me to add personal clothing photos,
+                category folders, deletion, and outfit inspiration.
+              </p>
 
-                <h4>Verified results</h4>
-                <p>28 automated tests passed with 93% code coverage.</p>
+              <h4>Verified results</h4>
+              <p>28 automated tests passed with 93% code coverage.</p>
 
-                <div class="links">
-                    <a href="https://jec87.github.io/is218-digital-closet/">
-                        Project research
-                    </a>
-                    <a href="https://github.com/jec87/is218-digital-closet">
-                        Source code
-                    </a>
-                </div>
+              <div class="links">
+                <a href="https://jec87.github.io/is218-digital-closet/">
+                  Project research
+                </a>
+                <a href="https://github.com/jec87/is218-digital-closet"
+                  >See the code</a
+                ><a
+                  href="https://github.com/jec87/is218-digital-closet/tree/main/tests"
+                  >See the tests</a
+                >
+              </div>
             </div>
-        </article>
+          </article>
 
-        <article class="project">
+          <article class="project">
             <div class="project-image studio">
-                <span>02</span>
-                <h3>Bench & Bolt</h3>
-                <p>Better service through organization.</p>
+              <h3>Bench & Bolt</h3>
+              <p>From inquiry to final fix.</p>
             </div>
 
             <div class="project-content">
-                <span class="eyebrow">GROUP CUSTOMER STUDIO</span>
-                <h3>Bench & Bolt</h3>
-                <p>
-                    A repair shop intake and tracking system
-                    designed to organize customer inquiries.
-                </p>
+              <span class="eyebrow">GROUP CUSTOMER STUDIO</span>
+              <h3>Bench & Bolt</h3>
+              <p>
+                A repair shop intake and tracking system designed to organize
+                customer inquiries.
+              </p>
 
-                <h4>The problem</h4>
-                <p>
-                    Staff need an organized way to receive,
-                    review, and track customer requests.
-                </p>
+              <h4>The problem</h4>
+              <p>
+                Staff need an organized way to receive, review, and track
+                customer requests.
+              </p>
 
-                <h4>Project approach</h4>
-                <p>
-                    The application uses Flask and SQLite to
-                    support a structured customer intake workflow.
-                </p>
+              <h4>Project approach</h4>
+              <p>
+                The application uses Flask and SQLite to support a structured
+                customer intake workflow.
+              </p>
 
-                <h4>My contribution</h4>
-                <p>
-                    My contributions included project setup, customer intake development, input validation, Flask and SQLite implementation, request tracking, HTML templates, and automated testing.
-                </p>
+              <h4>My contribution</h4>
+              <p>
+                My contributions included project setup, customer intake
+                development, input validation, Flask and SQLite implementation,
+                request tracking, HTML templates, and automated testing.
+              </p>
 
-                <h4>Current status</h4>
-                <p>
-                    Group project in development. Final verification
-                    and handoff are pending.
-                </p>
+              <h4>Try the workflow</h4>
+              <p>
+                The Flask and SQLite application supports intake, a saved queue,
+                and repair status changes. The browser demo lets visitors try
+                the workflow with fictional data. Team review and handoff remain
+                pending.
+              </p>
 
-                <div class="links">
-                    <a href="https://github.com/jec87/is218-bench-and-bolt">
-                        Project repository
-                    </a>
-                </div>
+              <div class="links">
+                <a href="https://jec87.github.io/is218-bench-and-bolt/"
+                  >Try the demo →</a
+                ><a href="bench-and-bolt.html">Read the case study →</a
+                ><a href="https://github.com/jec87/is218-bench-and-bolt"
+                  >See the code</a
+                ><a
+                  href="https://github.com/jec87/is218-bench-and-bolt/blob/main/tests/test_app.py"
+                  >See the tests</a
+                >
+              </div>
             </div>
-        </article>
-
-    </div>
-</section>
-
-
-<section id="technical-projects">
-    <span class="eyebrow">ADDITIONAL WORK</span>
-    <h2>Technical projects.</h2>
-    <p>
-        A collection of my programming coursework and technical
-        projects demonstrating my development as a designer
-        with software engineering experience.
-    </p>
-    <div class="technical-grid">
-        
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Rock Paper Scissors</h3>
-        <p>Python game development, game logic, and automated testing.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/is218-rps">View Repository</a>
+          </article>
         </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Calculator Design Patterns</h3>
-        <p>Object-oriented programming, Factory, Command, and Strategy patterns.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/is218-calculator-patterns">View Repository</a>
-        </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Statistics Practice</h3>
-        <p>Python statistical calculations and automated testing.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/is218-statistics-practice">View Repository</a>
-        </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Object-Oriented Calculator</h3>
-        <p>Calculator development using object-oriented programming.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/my-oop-calculator">View Repository</a>
-        </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Python Test 1</h3>
-        <p>Python programming fundamentals and software testing.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/is218_test1_official">View Repository</a>
-        </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Python Project Assessment</h3>
-        <p>Python programming and problem-solving exercises.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/python-project-assessment">View Repository</a>
-        </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Addition and Subtraction Practice</h3>
-        <p>Basic arithmetic operations and Python programming.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/addition-subtraction-practice">View Repository</a>
-        </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Server Studio</h3>
-        <p>Server development coursework.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/my-server-studio">View Repository</a>
-        </div>
-    </article>
-    
-    <article class="research-card">
-        <span class="eyebrow">TECHNICAL PROJECT</span>
-        <h3>Professional Web Portfolio</h3>
-        <p>Separate IS373 project exploring web development and professional portfolio design.</p>
-        <div class="links">
-            <a href="https://github.com/jec87/is373_fall2026">View Repository</a>
-        </div>
-    </article>
-    
-    </div>
-</section>
+      </section>
 
+      <section id="technical-projects">
+        <span class="eyebrow">ADDITIONAL WORK</span>
+        <h2>Technical projects.</h2>
+        <p>
+          A collection of my programming coursework and technical projects
+          demonstrating my development as a designer with software engineering
+          experience.
+        </p>
+        <div class="technical-grid">
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Rock Paper Scissors</h3>
+            <p>Python game development, game logic, and automated testing.</p>
+            <div class="links">
+              <a href="https://github.com/jec87/is218-rps">View Repository</a>
+            </div>
+          </article>
 
-<section id="research">
-    <span class="eyebrow">03 / CAREER RESEARCH</span>
-    <h2>Exploring my career direction.</h2>
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Calculator Design Patterns</h3>
+            <p>
+              Object-oriented programming, Factory, Command, and Strategy
+              patterns.
+            </p>
+            <div class="links">
+              <a href="https://github.com/jec87/is218-calculator-patterns"
+                >View Repository</a
+              >
+            </div>
+          </article>
 
-    <h3>Research Question</h3>
-    <p>Which career direction best combines my interests
-    in design, technology, and human-computer interaction?</p>
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Statistics Practice</h3>
+            <p>Python statistical calculations and automated testing.</p>
+            <div class="links">
+              <a href="https://github.com/jec87/is218-statistics-practice"
+                >View Repository</a
+              >
+            </div>
+          </article>
 
-    <p>Audience: Recruiters, hiring managers, and design teams.</p>
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Object-Oriented Calculator</h3>
+            <p>Calculator development using object-oriented programming.</p>
+            <div class="links">
+              <a href="https://github.com/jec87/my-oop-calculator"
+                >View Repository</a
+              >
+            </div>
+          </article>
 
-    <p>Sources reviewed on December 6, 2026.
-    Original publication dates were not available.</p>
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Python Test 1</h3>
+            <p>Python programming fundamentals and software testing.</p>
+            <div class="links">
+              <a href="https://github.com/jec87/is218_test1_official"
+                >View Repository</a
+              >
+            </div>
+          </article>
 
-    <div class="technical-grid">
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Python Project Assessment</h3>
+            <p>Python programming and problem-solving exercises.</p>
+            <div class="links">
+              <a href="https://github.com/jec87/python-project-assessment"
+                >View Repository</a
+              >
+            </div>
+          </article>
 
-        <article class="research-card">
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Addition and Subtraction Practice</h3>
+            <p>Basic arithmetic operations and Python programming.</p>
+            <div class="links">
+              <a href="https://github.com/jec87/addition-subtraction-practice"
+                >View Repository</a
+              >
+            </div>
+          </article>
+
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Server Studio</h3>
+            <p>Server development coursework.</p>
+            <div class="links">
+              <a href="https://github.com/jec87/my-server-studio"
+                >View Repository</a
+              >
+            </div>
+          </article>
+
+          <article class="research-card">
+            <span class="eyebrow">TECHNICAL PROJECT</span>
+            <h3>Professional Web Portfolio</h3>
+            <p>
+              Separate IS373 project exploring web development and professional
+              portfolio design.
+            </p>
+            <div class="links">
+              <a href="https://github.com/jec87/is373_fall2026"
+                >View Repository</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="research">
+        <span class="eyebrow">CAREER RESEARCH</span>
+        <h2>Exploring my career direction.</h2>
+
+        <h3>Research Question</h3>
+        <p>
+          Which career direction best combines my interests in design,
+          technology, and human-computer interaction?
+        </p>
+
+        <p>Audience: Recruiters, hiring managers, and design teams.</p>
+
+        <p>
+          Sources reviewed on December 6, 2026. Original publication dates were
+          not available.
+        </p>
+
+        <div class="technical-grid">
+          <article class="research-card">
             <span class="eyebrow">SOFTWARE ENGINEERING</span>
             <h3>Palantir</h3>
             <h4>Forward Deployed Software Engineer, New Grad</h4>
             <p>New York, NY</p>
 
             <h4>Responsibilities</h4>
-            <p>Understand customer problems and develop
-            technical solutions using software, data, and AI.</p>
+            <p>
+              Understand customer problems and develop technical solutions using
+              software, data, and AI.
+            </p>
 
             <h4>Qualifications</h4>
-            <p>Engineering degree, programming proficiency,
-            and graduation in December 2026 or Spring 2027.</p>
+            <p>
+              Engineering degree, programming proficiency, and graduation in
+              December 2026 or Spring 2027.
+            </p>
 
             <h4>Skills to develop</h4>
-            <p>Advanced programming, system architecture,
-            and production software development.</p>
+            <p>
+              Advanced programming, system architecture, and production software
+              development.
+            </p>
 
             <div class="links">
-                <a href="https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728">
-                Original Job Posting</a>
+              <a
+                href="https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728"
+              >
+                Original Job Posting</a
+              >
             </div>
-        </article>
+          </article>
 
-        <article class="research-card">
+          <article class="research-card">
             <span class="eyebrow">AI PRODUCT DESIGN</span>
             <h3>OpenAI</h3>
             <h4>Product Designer, Education</h4>
             <p>San Francisco, CA</p>
 
             <h4>Responsibilities</h4>
-            <p>Design AI-powered educational experiences,
-            conduct research, develop prototypes, and
-            collaborate with engineering teams.</p>
+            <p>
+              Design AI-powered educational experiences, conduct research,
+              develop prototypes, and collaborate with engineering teams.
+            </p>
 
             <h4>Qualifications</h4>
-            <p>Staff-level design experience, strong visual
-            and interaction design, product thinking,
-            and experience leading complex design projects.</p>
+            <p>
+              Staff-level design experience, strong visual and interaction
+              design, product thinking, and experience leading complex design
+              projects.
+            </p>
 
             <h4>Skills to develop</h4>
-            <p>Advanced prototyping, design systems,
-            AI interaction design, and usability research.</p>
+            <p>
+              Advanced prototyping, design systems, AI interaction design, and
+              usability research.
+            </p>
 
             <div class="links">
-                <a href="https://openai.com/careers/product-designer-education-san-francisco/">
-                Original Job Posting</a>
+              <a
+                href="https://openai.com/careers/product-designer-education-san-francisco/"
+              >
+                Original Job Posting</a
+              >
             </div>
-        </article>
+          </article>
 
-        <article class="research-card">
+          <article class="research-card">
             <span class="eyebrow">HEALTHCARE AI</span>
             <h3>Century Health</h3>
             <h4>AI Engineer</h4>
             <p>New York, NY</p>
 
             <h4>Responsibilities</h4>
-            <p>Develop AI tools for life sciences and
-            transform clinical records into useful
-            research information.</p>
+            <p>
+              Develop AI tools for life sciences and transform clinical records
+              into useful research information.
+            </p>
 
             <h4>Qualifications</h4>
-            <p>Two to six years of AI or machine learning
-            experience, including production LLM systems.</p>
+            <p>
+              Two to six years of AI or machine learning experience, including
+              production LLM systems.
+            </p>
 
             <h4>Skills to develop</h4>
-            <p>Machine learning, healthcare data privacy,
-            AI evaluation, and data processing.</p>
+            <p>
+              Machine learning, healthcare data privacy, AI evaluation, and data
+              processing.
+            </p>
 
             <div class="links">
-                <a href="https://jobs.ashbyhq.com/century.health/3bb232f1-0863-40ba-a91c-43940389811c">
-                Original Job Posting</a>
+              <a
+                href="https://jobs.ashbyhq.com/century.health/3bb232f1-0863-40ba-a91c-43940389811c"
+              >
+                Original Job Posting</a
+              >
             </div>
-        </article>
+          </article>
+        </div>
 
-    </div>
+        <h3>Comparing Two Career Directions</h3>
 
-    <h3>Comparing Two Career Directions</h3>
-
-    <div class="research-grid">
-        <article class="research-card">
+        <div class="research-grid">
+          <article class="research-card">
             <h3>UX/UI and AI Product Design</h3>
-            <p>Focuses on understanding user needs,
-            creating intuitive interfaces, prototyping,
-            accessibility, and usability testing.</p>
-        </article>
+            <p>
+              Focuses on understanding user needs, creating intuitive
+              interfaces, prototyping, accessibility, and usability testing.
+            </p>
+          </article>
 
-        <article class="research-card">
+          <article class="research-card">
             <h3>Software and AI Engineering</h3>
-            <p>Focuses on programming, technical architecture,
-            data processing, AI integration, and
-            reliable software deployment.</p>
-        </article>
-    </div>
+            <p>
+              Focuses on programming, technical architecture, data processing,
+              AI integration, and reliable software deployment.
+            </p>
+          </article>
+        </div>
 
-    <h3>Research Findings</h3>
-    <p>All three positions involve solving real problems
-    through technology. Product design emphasizes the
-    user experience, while engineering positions require
-    deeper technical implementation skills.</p>
+        <h3>Research Findings</h3>
+        <p>
+          All three positions involve solving real problems through technology.
+          Product design emphasizes the user experience, while engineering
+          positions require deeper technical implementation skills.
+        </p>
 
-    <h3>My Career Direction</h3>
-    <p>My preferred direction is UX/UI design because it
-    combines creativity, technology, and understanding
-    how people interact with digital products.</p>
+        <h3>My Career Direction</h3>
+        <p>
+          My preferred direction is UX/UI design because it combines creativity,
+          technology, and understanding how people interact with digital
+          products.
+        </p>
 
-    <h3>How My Projects Support This Direction</h3>
-    <p>Digital Closet demonstrates interface design,
-    user feedback, and iterative development.
-    Bench and Bolt demonstrates workflow design and
-    customer-centered problem solving. My additional
-    programming projects demonstrate technical foundations.</p>
+        <h3>How My Projects Support This Direction</h3>
+        <p>
+          Digital Closet demonstrates interface design, user feedback, and
+          iterative development. Bench and Bolt demonstrates workflow design and
+          customer-centered problem solving. My additional programming projects
+          demonstrate technical foundations.
+        </p>
 
-    <h3>Assumptions and Limitations</h3>
-    <p>These three postings represent a small sample
-    of the job market. They are career research examples,
-    not claims that I currently meet their qualifications.
-    Job requirements may change over time.</p>
+        <h3>Assumptions and Limitations</h3>
+        <p>
+          These three postings represent a small sample of the job market. They
+          are career research examples, not claims that I currently meet their
+          qualifications. Job requirements may change over time.
+        </p>
 
-    <h3>Research Verification</h3>
-    <p>AI assisted with identifying and summarizing
-    employer postings. Original employer sources are
-    linked for verification.</p>
+        <h3>Research Verification</h3>
+        <p>
+          AI assisted with identifying and summarizing employer postings.
+          Original employer sources are linked for verification.
+        </p>
 
-    <div class="links">
-        <a href="https://jec87.github.io/is218-digital-closet/">
-        Creative Project Research</a>
-        <a href="#projects">View My Case Studies</a>
-        <a href="#technical-projects">View Technical Projects</a>
-    </div>
-</section>
+        <div class="links">
+          <a href="https://jec87.github.io/is218-digital-closet/">
+            Creative Project Research</a
+          >
+          <a href="#projects">View My Case Studies</a>
+          <a href="#technical-projects">View Technical Projects</a>
+        </div>
+      </section>
 
+      <section id="contact">
+        <span class="eyebrow">CONNECT</span>
+        <h2>Let's connect.</h2>
+        <p>
+          I'm interested in opportunities to learn, collaborate, and grow as a
+          designer.
+        </p>
 
-<section id="contact">
-    <span class="eyebrow">04 / CONNECT</span>
-    <h2>Let's connect.</h2>
-    <p>I'm interested in opportunities to learn, collaborate,
-    and grow as a designer.</p>
+        <div class="links">
+          <a href="https://github.com/jec87">GitHub</a>
+          <a href="https://www.linkedin.com/in/jiyeon-choi-19298b31b/"
+            >LinkedIn</a
+          >
+          <a href="resume.docx" download>Download My Resume</a>
+        </div>
+      </section>
+    </main>
 
-    <div class="links">
-        <a href="https://github.com/jec87">GitHub</a>
-        <a href="https://www.linkedin.com/in/jiyeon-choi-19298b31b/">LinkedIn</a>
-        <a href="resume.docx" download>Download My Resume</a>
-    </div>
-</section>
-
-</main>
-
-<footer>
-    <p>Jiyeon Choi — Design & Technology Portfolio</p>
-    <p>IS218 Career Portfolio | 2026</p>
-</footer>
-
-</body>
+    <footer>
+      <p>Jiyeon Choi — Design & Technology Portfolio</p>
+      <p>IS218 Career Portfolio | 2026</p>
+    </footer>
+  </body>
 </html>

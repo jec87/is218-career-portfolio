@@ -88,3 +88,11 @@ I chose a simple and clean layout to help recruiters and hiring managers quickly
 
 Update the Bench & Bolt case study as the team completes the final group project and continue improving the portfolio.
 
+
+## Project presentation update
+
+The IS218 portfolio now includes a dedicated Bench & Bolt case study, direct
+browser-demo, code, test, and plan links, and a cream/forest/sage visual update.
+The existing resume, research, project contributions, and professional links
+are retained. The Bench & Bolt demo link requires that repository's `docs/`
+directory to be published with GitHub Pages. This update used AI assistance.
