@@ -19,7 +19,7 @@ body {
     margin: 0;
     background: var(--background);
     color: var(--text);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "PT Serif", Georgia, serif !important;
     line-height: 1.7;
 }
 
@@ -73,7 +73,7 @@ section {
 }
 
 h1, h2 {
-    font-family: Georgia, serif;
+    font-family: "PT Serif", Georgia, serif !important;
     font-weight: normal;
     line-height: 1.15;
 }
@@ -161,7 +161,7 @@ p {
 }
 
 .project-image h3 {
-    font-family: Georgia, serif;
+    font-family: "PT Serif", Georgia, serif !important;
     font-size: 38px;
     font-weight: normal;
 }
@@ -273,3 +273,1036 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* Creative Editorial Portfolio */
+
+:root {
+    --cream: #fff9f3;
+    --pink: #f5c5d9;
+    --lavender: #ded5fa;
+    --yellow: #fff0b5;
+    --ink: #292333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "PT Serif", Georgia, serif !important;
+}
+
+header {
+    background: rgba(255, 249, 243, 0.95);
+    backdrop-filter: blur(15px);
+}
+
+nav a {
+    border-radius: 30px;
+    padding: 8px 14px;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background: var(--pink);
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(120deg, #f9d5e5, #e6ddff, #fff0ce);
+    border-radius: 36px;
+    margin: 25px auto;
+    padding: 100px 7%;
+    isolation: isolate;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    font-weight: 800;
+    letter-spacing: -0.065em;
+    line-height: 1.05;
+    color: var(--ink);
+}
+
+.hero::after {
+    content: "✳";
+    position: absolute;
+    right: 5%;
+    top: 8%;
+    font-size: clamp(80px, 15vw, 200px);
+    color: rgba(255,255,255,0.55);
+    z-index: -1;
+    transform: rotate(15deg);
+}
+
+section h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    letter-spacing: -0.045em;
+    font-weight: 800;
+}
+
+.project-grid {
+    gap: 28px;
+}
+
+.project-card,
+.research-card {
+    border: 1px solid rgba(41,35,51,0.1);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(41,35,51,0.05);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.project-card:nth-child(odd) {
+    background: var(--pink);
+}
+
+.project-card:nth-child(even) {
+    background: var(--lavender);
+}
+
+.research-card:nth-child(3n+1) {
+    background: #f9dce8;
+}
+
+.research-card:nth-child(3n+2) {
+    background: #e8e0fc;
+}
+
+.research-card:nth-child(3n+3) {
+    background: #fff0c8;
+}
+
+.project-card:hover,
+.research-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(41,35,51,0.12);
+}
+
+.project-content {
+    background: transparent;
+    padding: 30px;
+}
+
+.project-card h3,
+.research-card h3 {
+    font-size: 1.5rem;
+    letter-spacing: -0.03em;
+}
+
+.btn,
+.button {
+    border-radius: 50px;
+    background: var(--ink);
+    color: white;
+    padding: 13px 24px;
+    transition: transform 0.2s;
+}
+
+.btn:hover,
+.button:hover {
+    transform: translateY(-3px);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #7951b3;
+    outline-offset: 5px;
+}
+
+footer {
+    background: var(--lavender);
+    color: var(--ink);
+    border-radius: 30px 30px 0 0;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        padding: 60px 25px;
+        border-radius: 24px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 10vw, 4rem);
+    }
+
+    .project-card,
+    .research-card {
+        border-radius: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+
+
+.logo, .brand {
+    font-family: "PT Serif", Georgia, serif !important;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #292333;
+}
+
+
+/* Consistent typography */
+
+html, body, body *, button, input, textarea {
+    font-family: "PT Serif", Georgia, serif !important;
+}
+
+.logo, .brand {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    letter-spacing: -0.035em;
+}
+
+p, li {
+    font-weight: 400;
+    letter-spacing: normal;
+}
+
+
+/* Consistent project stationery design */
+
+#projects .project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    align-items: stretch;
+}
+
+#projects .project-grid > * {
+    position: relative;
+    background: #fffaf5 !important;
+    border: 1px solid #d8c7d4 !important;
+    border-radius: 8px !important;
+    overflow: visible;
+    transform: none;
+    box-shadow: 6px 8px 0 #e9dced;
+}
+
+#projects .project-grid > *:first-child > :first-child {
+    background: #f5c5d9 !important;
+}
+
+#projects .project-grid > *:nth-child(2) > :first-child {
+    background: #ded5fa !important;
+}
+
+#projects .project-grid > * > :first-child {
+    border-radius: 7px 7px 0 0;
+    min-height: 220px;
+    padding: 35px;
+    box-sizing: border-box;
+    background-image: repeating-linear-gradient(
+        transparent 0px,
+        transparent 27px,
+        #ffffff55 28px
+    ) !important;
+}
+
+#projects .project-grid * {
+    font-family: "PT Serif", Georgia, serif !important;
+    color: #302638;
+}
+
+#projects .project-grid h2,
+#projects .project-grid h3 {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+#projects .project-grid p {
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+#projects .project-content {
+    padding: 30px;
+    background-color: #fffaf5 !important;
+    background-image: repeating-linear-gradient(
+        transparent 0px,
+        transparent 31px,
+        #e7dce650 32px
+    );
+}
+
+#projects .project-grid > *::before {
+    border: 4px solid #99939f;
+    border-bottom-color: transparent;
+    width: 20px;
+    height: 60px;
+    top: -20px;
+    right: 25px;
+    border-radius: 15px;
+    transform: rotate(12deg);
+}
+
+#projects .project-grid .eyebrow {
+    color: #79566e !important;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+#projects .links a {
+    display: inline-block;
+    background: #302638 !important;
+    color: #ffffff !important;
+    padding: 10px 18px;
+    border-radius: 24px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+#projects .links a:hover {
+    background: #79566e !important;
+}
+
+@media (max-width: 700px) {
+    #projects .project-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    #projects .project-content {
+        padding: 22px;
+    }
+}
+
+
+/* Custom project illustrations */
+
+#projects .project-grid > * > :first-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 330px;
+    padding: 210px 28px 28px;
+    background-repeat: no-repeat !important;
+    background-position: center 12px !important;
+    background-size: 100% 190px !important;
+}
+
+#projects .project-grid > *:first-child > :first-child {
+    background-color: #f5c5d9 !important;
+    background-image: url("images/closet.svg") !important;
+}
+
+#projects .project-grid > *:nth-child(2) > :first-child {
+    background-color: #ded5fa !important;
+    background-image: url("images/bench.svg") !important;
+}
+
+#projects .project-grid > * > :first-child h2,
+#projects .project-grid > * > :first-child h3 {
+    font-family: "PT Serif", Georgia, serif !important;
+    font-size: 30px !important;
+    font-weight: 700 !important;
+    color: #302638 !important;
+}
+
+@media (max-width: 700px) {
+    #projects .project-grid > * > :first-child {
+        min-height: 300px;
+        padding: 190px 22px 22px;
+        background-size: 100% 175px !important;
+    }
+}
+
+
+/* Fix project illustration layout */
+
+#projects .project-grid > * > :first-child {
+    background-repeat: no-repeat !important;
+    background-position: center 20px !important;
+    background-size: auto 165px !important;
+    min-height: 350px !important;
+    height: auto !important;
+    padding: 200px 25px 25px !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    text-align: center;
+}
+
+#projects .project-grid > * > :first-child * {
+    margin: 0 !important;
+    background: transparent !important;
+}
+
+#projects .project-grid > * > :first-child h2,
+#projects .project-grid > * > :first-child h3 {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+}
+
+#projects .project-grid > * > :first-child p {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+
+#projects .project-grid > * {
+    display: flex;
+    flex-direction: column;
+}
+
+#projects .project-content {
+    flex: 1;
+}
+
+@media (max-width: 700px) {
+    #projects .project-grid > * > :first-child {
+        background-size: auto 145px !important;
+        padding: 180px 20px 25px !important;
+        min-height: 320px !important;
+    }
+}
+
+
+/* Final project card layout */
+
+#projects .project-grid .project-image.closet,
+#projects .project-grid .project-image.studio {
+    background-image: none !important;
+    background-repeat: no-repeat !important;
+    padding: 25px !important;
+    height: auto !important;
+    min-height: 340px !important;
+    display: grid !important;
+    grid-template-rows: 180px 20px auto 48px;
+    align-content: center;
+    justify-items: center;
+    gap: 10px !important;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#projects .project-grid .project-image.closet {
+    background-color: #f5c5d9 !important;
+}
+
+#projects .project-grid .project-image.studio {
+    background-color: #ded5fa !important;
+}
+
+#projects .project-grid .project-image .project-art {
+    display: block !important;
+    width: 100% !important;
+    height: 180px !important;
+    object-fit: contain;
+    margin: 0 auto !important;
+    background: none !important;
+}
+
+#projects .project-image h3 {
+    font-family: "PT Serif", Georgia, serif !important;
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    color: #302638 !important;
+}
+
+#projects .project-image p {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+    color: #302638 !important;
+}
+
+#projects .project-image span {
+    font-size: 12px !important;
+    letter-spacing: 2px;
+    margin: 0 !important;
+}
+
+#projects .project {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: visible !important;
+    border-radius: 8px;
+    box-shadow: 6px 8px 0 #e9dced;
+}
+
+#projects .project::before {
+    content: "";
+    position: absolute;
+    right: 22px;
+    top: -18px;
+    width: 18px;
+    height: 55px;
+    border: 3px solid #918799;
+    border-radius: 14px;
+    transform: rotate(12deg);
+    z-index: 10;
+    pointer-events: none;
+}
+
+#projects .project-content {
+    flex: 1;
+    background-color: #fffaf5 !important;
+    padding: 28px !important;
+}
+
+@media (max-width: 700px) {
+    #projects .project-grid .project-image.closet,
+    #projects .project-grid .project-image.studio {
+        padding: 20px !important;
+        min-height: 310px !important;
+    }
+}
+
+
+/* Introduction social links */
+
+.hero-socials {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0 0 10px;
+}
+
+.hero-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 19px;
+    border: 1px solid #b69cb5;
+    border-radius: 30px;
+    background: #ffffff55;
+    color: #302638 !important;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.hero-socials a:hover {
+    background: #ffffff;
+    border-color: #79566e;
+}
+
+@media (max-width: 700px) {
+    .hero-socials {
+        display: flex;
+        margin: 16px 0 0;
+    }
+}
+
+
+/* Compact hero - final override */
+
+html body .hero {
+    padding: 35px 40px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 25px auto !important;
+    max-width: 1100px !important;
+    box-sizing: border-box !important;
+}
+
+html body .hero h1,
+html body .hero h1 * {
+    font-size: 32px !important;
+    font-weight: 600 !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.8px !important;
+}
+
+html body .hero h1 {
+    margin: 12px 0 !important;
+}
+
+html body .hero p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    margin: 12px 0 !important;
+}
+
+html body .hero::after {
+    display: none !important;
+}
+
+html body .hero-socials {
+    margin-top: 10px !important;
+}
+
+@media (max-width: 700px) {
+    html body .hero {
+        padding: 25px !important;
+    }
+
+    html body .hero h1,
+    html body .hero h1 * {
+        font-size: 26px !important;
+    }
+}
+
+
+/* Pastel notebook introduction */
+
+html body .hero {
+    position: relative !important;
+    isolation: isolate;
+    overflow: visible !important;
+    width: calc(100% - 40px) !important;
+    max-width: 1100px !important;
+    padding: 45px 45px 45px 65px !important;
+    margin: 35px auto !important;
+    border-radius: 5px 12px 12px 5px !important;
+    border: 1px solid #dfc1d2 !important;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent 38px,
+            #d79ab5 38px,
+            #d79ab5 40px,
+            transparent 40px
+        ),
+        repeating-linear-gradient(
+            to bottom,
+            transparent 0px,
+            transparent 27px,
+            #dcbace66 28px
+        ),
+        #fce4ed !important;
+
+    box-shadow:
+        7px 8px 0 #ded5fa,
+        10px 14px 25px #30263812 !important;
+}
+
+html body .hero h1,
+html body .hero h1 * {
+    font-size: 40px !important;
+    font-weight: 600 !important;
+    line-height: 1.25 !important;
+    letter-spacing: -1px !important;
+}
+
+html body .hero p {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+}
+
+/* Spiral notebook binding */
+
+html body .hero::before {
+    content: "" !important;
+    display: block !important;
+    position: absolute;
+    left: -14px;
+    top: 18px;
+    bottom: 18px;
+    width: 38px;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 12px,
+        #b5a8bd 12px,
+        #e3dce8 14px,
+        #8e8198 18px,
+        transparent 19px,
+        transparent 32px
+    ) !important;
+    border-radius: 12px;
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* Lavender washi tape */
+
+html body .hero::after {
+    content: "" !important;
+    display: block !important;
+    position: absolute;
+    top: -12px !important;
+    right: 35px !important;
+    width: 100px;
+    height: 28px;
+    background: #c6b2e5 !important;
+    transform: rotate(7deg);
+    opacity: 0.8 !important;
+    z-index: 5;
+    pointer-events: none;
+}
+
+@media (max-width: 700px) {
+    html body .hero {
+        padding: 30px 20px 30px 48px !important;
+        width: calc(100% - 32px) !important;
+    }
+
+    html body .hero h1,
+    html body .hero h1 * {
+        font-size: 32px !important;
+    }
+
+    html body .hero::after {
+        width: 65px;
+        height: 20px;
+    }
+}
+
+
+/* Expandable pastel research notes */
+
+#research .research-note {
+    position: relative;
+    margin: 16px 0;
+    border: 1px solid #d8c7d4;
+    border-radius: 8px;
+    background: #f5c5d9;
+    box-shadow: 4px 5px 0 #e9dced;
+    overflow: hidden;
+}
+
+#research .note-2,
+#research .note-5 {
+    background: #ded5fa;
+}
+
+#research .note-3 {
+    background: #fff0c8;
+}
+
+#research .note-4 {
+    background: #f9dce8;
+}
+
+#research .research-note summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 24px;
+    cursor: pointer;
+    font-family: "PT Serif", Georgia, serif !important;
+    font-size: 17px;
+    font-weight: 600;
+    color: #302638;
+    list-style: none;
+}
+
+#research .research-note summary::-webkit-details-marker {
+    display: none;
+}
+
+#research .research-note summary::after {
+    content: "+";
+    font-size: 25px;
+    font-weight: 400;
+    flex-shrink: 0;
+}
+
+#research .research-note[open] summary::after {
+    content: "−";
+}
+
+#research .research-note summary:hover {
+    background: #ffffff40;
+}
+
+#research .note-content {
+    padding: 20px 24px;
+    border-top: 1px dashed #cbb5c8;
+    background: repeating-linear-gradient(
+        to bottom,
+        #fffaf5 0px,
+        #fffaf5 29px,
+        #eadde6 30px
+    );
+}
+
+#research .note-content p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #504552;
+}
+
+#research .links a {
+    border: 1px solid #b69cb5 !important;
+    border-radius: 25px !important;
+    background: #f0e5f6 !important;
+    color: #302638 !important;
+    padding: 10px 18px;
+}
+
+#research .links a:hover {
+    background: #f5c5d9 !important;
+}
+
+@media (max-width: 700px) {
+    #research .research-note summary {
+        font-size: 15px;
+        padding: 16px;
+    }
+
+    #research .note-content {
+        padding: 16px;
+    }
+}
+
+
+/* Unified PT Serif typography */
+
+html body,
+html body *,
+html body *::before,
+html body *::after {
+    font-family: "PT Serif", Georgia, serif !important;
+    letter-spacing: normal !important;
+}
+
+html body h1,
+html body h2,
+html body h3,
+html body h4 {
+    font-weight: 700 !important;
+}
+
+html body p,
+html body li {
+    font-weight: 400 !important;
+    line-height: 1.7;
+}
+
+html body .logo,
+html body .brand {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+}
+
+html body .hero h1,
+html body .hero h1 * {
+    font-size: 40px !important;
+    font-weight: 700 !important;
+}
+
+html body .eyebrow {
+    letter-spacing: 1.5px !important;
+}
+
+@media (max-width: 700px) {
+    html body .hero h1,
+    html body .hero h1 * {
+        font-size: 32px !important;
+    }
+}
+
+
+/* Global typography */
+
+:root,
+html,
+body,
+body *,
+body *::before,
+body *::after,
+button,
+input,
+select,
+textarea,
+summary {
+    font-family: "PT Serif", Georgia, serif !important;
+}
+
+
+/* Personal sticky note */
+
+html body .hero-sticky {
+    position: absolute;
+    top: 45px;
+    right: 35px;
+    width: 165px;
+    padding: 25px 15px 18px;
+    box-sizing: border-box;
+    background: #fff0b5;
+    color: #302638;
+    text-align: center;
+    transform: rotate(6deg);
+    box-shadow: 4px 7px 12px #30263820;
+    z-index: 6;
+}
+
+.hero-sticky::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 30%;
+    width: 65px;
+    height: 23px;
+    background: #c6b2e5bb;
+    transform: rotate(-5deg);
+}
+
+.hero-sticky strong {
+    font-size: 15px;
+}
+
+html body .hero .hero-sticky p {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+    margin: 12px 0 !important;
+    color: #625765;
+}
+
+.hero-sticky span {
+    font-size: 30px;
+    color: #b87b98;
+}
+
+@media (min-width: 1000px) {
+    html body .hero h1 {
+        max-width: calc(100% - 190px);
+    }
+
+    html body .hero > p {
+        max-width: calc(100% - 190px);
+    }
+}
+
+/* Creative about-me mood board */
+
+.about-moodboard {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin: 35px 0;
+}
+
+.mood-note {
+    position: relative;
+    padding: 28px;
+    border: 1px solid #d9c7d6;
+    border-radius: 5px;
+    box-shadow: 5px 6px 0 #e8dcec;
+}
+
+.mood-note.inspiration {
+    background: #fce4ed;
+    transform: rotate(-1deg);
+}
+
+.mood-note.philosophy {
+    background: #ded5fa;
+    transform: rotate(1deg);
+}
+
+.mood-note::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: calc(50% - 40px);
+    width: 80px;
+    height: 25px;
+    background: #e5b5c7aa;
+    transform: rotate(-5deg);
+}
+
+.mood-note.philosophy::before {
+    background: #bba5ddaa;
+}
+
+.mood-symbol {
+    display: block;
+    font-size: 38px;
+    color: #79566e;
+    margin-bottom: 12px;
+}
+
+.mood-note h3 {
+    font-size: 23px !important;
+    margin: 0 0 12px;
+    color: #302638;
+}
+
+.mood-note p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+    color: #504552;
+}
+
+#about .skills,
+#about .tags {
+    background: #fff0c8;
+    padding: 25px;
+    border-radius: 5px;
+    border: 1px solid #e1d2b0;
+    box-shadow: 4px 5px 0 #e8dcec;
+}
+
+#about .skills::before,
+#about .tags::before {
+    content: "My creative toolbox";
+    display: block;
+    width: 100%;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 999px) {
+    html body .hero-sticky {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: 0 0 25px auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .about-moodboard {
+        grid-template-columns: 1fr;
+    }
+
+    .mood-note {
+        transform: none !important;
+    }
+
+    html body .hero-sticky {
+        width: 145px;
+    }
+}
+
+/* Keep typography consistent */
+
+.hero-sticky,
+.hero-sticky *,
+.about-moodboard,
+.about-moodboard * {
+    font-family: "PT Serif", Georgia, serif !important;
+}
+
