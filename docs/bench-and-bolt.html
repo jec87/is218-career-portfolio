@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bench &amp; Bolt | Jiyeon Choi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="logo" href="index.html">JC.</a>
+      <nav aria-label="Main">
+        <a href="index.html#projects">All work</a
+        ><a href="resume.docx">Résumé</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="case-hero">
+        <span class="eyebrow">GROUP CUSTOMER STUDIO · FLASK + SQLITE</span>
+        <h1>One queue.<br />A clearer repair workflow.</h1>
+        <p>
+          Bench &amp; Bolt gives a fictional bicycle repair shop a place to
+          capture inquiries and track decisions.
+        </p>
+        <div class="links">
+          <a href="https://jec87.github.io/is218-bench-and-bolt/"
+            >Try the demo →</a
+          ><a href="https://github.com/jec87/is218-bench-and-bolt"
+            >See the code →</a
+          ><a
+            href="https://github.com/jec87/is218-bench-and-bolt/blob/main/tests/test_app.py"
+            >See the tests →</a
+          >
+        </div>
+      </section>
+      <section class="case-layout">
+        <div>
+          <h2>Start with the staff.</h2>
+          <p>
+            The simulated customer needed a consistent way to capture walk-in
+            repair inquiries and follow their progress. We chose staff intake to
+            keep the first workflow focused.
+          </p>
+          <h3>My contribution</h3>
+          <p>
+            I worked on the initial project setup, customer research, intake
+            form, validation, Flask and SQLite implementation, request tracking,
+            templates, and automated tests, with AI assistance.
+          </p>
+          <h3>How it works</h3>
+          <p>
+            Staff enter a rider label, bike type, problem, and optional
+            preferred day. The saved inquiry starts as Pending review. Staff can
+            accept or decline it, then complete accepted work. Every inquiry has
+            a detail page and stays in the queue after a restart.
+          </p>
+        </div>
+        <div>
+          <h2>The process</h2>
+          <p>
+            The customer simulation led to four stories covering intake, queue
+            review, decisions, and confirmation. The application validates input
+            before saving and limits status changes to the agreed workflow.
+          </p>
+          <p>
+            The interface update connects the form, queue, and details with
+            shared navigation and visible status labels. A confirmation screen
+            gives staff a direct path to the saved inquiry.
+          </p>
+          <p>
+            The separate browser demo uses local storage so portfolio visitors
+            can try the same transitions with fictional records. Each browser
+            keeps its own demo queue.
+          </p>
+          <div class="links">
+            <a
+              href="https://github.com/jec87/is218-bench-and-bolt/blob/main/README.md"
+              >See the project plan →</a
+            >
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Check the result.</h2>
+        <p>
+          The existing eight automated tests cover page access, saving valid
+          inquiries, input rejection, accepted-to-completed transitions, and
+          blocked transitions. Team feedback, cross-review, and final handoff
+          are still pending.
+        </p>
+        <p>
+          The public demo is a local browser simulation. The Flask application
+          stores shared records in SQLite when run locally for trusted staff. A
+          hosted staff deployment needs authentication and authorization.
+        </p>
+
+      </section>
+    </main>
+    <footer>Jiyeon Choi · UX/UI Design</footer>
+  </body>
+</html>
