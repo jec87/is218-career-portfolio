@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Closet | Jiyeon Choi</title>
+<link rel="stylesheet" href="style.css">
+<style>
+#main figure{margin:0 auto}#main figure img{display:block;width:100%;height:auto;border-radius:14px}
+figcaption{font-size:.95rem;margin-top:12px;line-height:1.5}
+.case-layout h3{margin-top:1.6rem}
+#main p{max-width:68ch;line-height:1.65}
+#main .links{flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="logo" href="index.html">JC.</a><nav aria-label="Main"><a href="index.html#projects">All work</a><a href="resume.docx">Résumé</a></nav></header>
+<main id="main">
+<section class="case-hero">
+<span class="eyebrow">IS218 · CREATIVE PROJECT · FLASK + SQLITE</span>
+<h1>Digital Closet</h1>
+<p>I built Digital Closet for mornings when I remember liking an outfit but can’t remember what I wore together. I wanted a way to see the clothes I already own, pair them up and find the same combination later.</p>
+<div class="links">
+<a href="https://jiyeonchoi.xyz/digital-closet/">Try the demo →</a>
+<a href="https://github.com/jec87/is218-digital-closet">See the code →</a>
+<a href="https://github.com/jec87/is218-digital-closet/tree/main/tests">Explore the tests →</a>
+</div></section>
+<figure><img src="images/wardrobe.png" alt="Digital Closet showing an empty wardrobe, clothing category tabs, an Add clothing button and the outfit builder on the right.">
+<figcaption>My wardrobe before the first upload. The empty outfit builder explains how to start a look.</figcaption></figure>
+<section class="case-layout">
+<div><h2>Building a look</h2>
+<p>I designed the wardrobe like a personal scrapbook. Photos help me tell two similar shirts apart, and the category tabs let me narrow the collection to just the pieces I need.</p>
+<h3>Keeping selections in view</h3>
+<p>I put the outfit builder beside the wardrobe so someone choosing pants can still see the shirt they picked. Once they save the combination, they can return to Saved outfits from the sidebar.</p></div>
+<div><h2>Peer review</h2>
+<p>After peer review, I added clothing categories, a way to delete unwanted pieces and a Discover page for outfit inspiration. Now someone who uploads the wrong photo can remove it, and someone who needs an idea can browse looks before building their own.</p>
+<p>My classmate reviewed the update and gave positive feedback on the new features.</p>
+<div class="links"><a href="https://github.com/jec87/is218-digital-closet/issues/1">Read the peer review →</a></div></div>
+</section>
+<section class="case-layout">
+<div><h2>From Save to Saved outfits</h2>
+<p>When a user saves a look, the Flask app stores the outfit in SQLite with the signed-in user’s ID. When they return, the history page uses that ID to look up their outfits.</p>
+<p>One place this can fail is the history query. Leaving out the account filter could show someone else’s outfits even if saving worked correctly.</p></div>
+<div><h2>Checking the result</h2>
+<p>I used automated tests to check AI-assisted changes. In my December 6 test run, 28 tests passed with 93% code coverage. That figure tells me how much code ran during testing. It doesn’t tell me whether a returning user can find a look.</p>
+<h3>Live demo check</h3>
+<p>Save a shirt and jeans in one demo account. Sign out, sign back in and find that look in Saved outfits. Update the account, then switch to a second account and save a different look. Check both histories again. Each should show only that account’s selections.</p></div>
+</section>
+<div class="links"><a href="index.html#projects">← Back to all work</a></div>
+</main><footer>Jiyeon Choi · UX/UI Design</footer></body></html>
